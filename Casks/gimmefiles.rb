@@ -7,7 +7,7 @@ cask "gimmefiles" do
   desc "Send files straight from one device to another through a link"
   homepage "https://gimmefiles.web.app/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Gimme Files.app"
 
