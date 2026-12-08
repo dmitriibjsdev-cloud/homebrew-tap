@@ -5,15 +5,17 @@ Gimme Files sends a file straight from your computer to another device through a
 ## Install
 
 ```sh
-brew install dmitriibjsdev-cloud/tap/gimmefiles
+brew install --cask dmitriibjsdev-cloud/tap/gimmefiles
 ```
 
-Then run `gimmefiles` to start the app. To see the app in Launchpad and Spotlight, follow the steps that `brew info gimmefiles` shows.
+Homebrew puts Gimme Files into the Applications folder. Open it from Launchpad or Spotlight.
+
+The app is signed with a Developer ID certificate and notarized by Apple.
 
 ## Update
 
 ```sh
-brew upgrade gimmefiles
+brew upgrade --cask gimmefiles
 ```
 
 The installers are in https://github.com/dmitriibjsdev-cloud/gimmefiles-dist.
